@@ -1,0 +1,17 @@
+[
+    {
+        "name": "Prathamesh Anant awale",
+        "age": 20,
+        "email": "prathmesh@gmail.com",
+        "pin": 1234,
+        "accountNo.": "ZFA78409",
+        "balance": 500.0,
+        "transactions": [
+            {
+                "type": "Deposit",
+                "amount": 500.0,
+                "date": "2026-08-22 16:18:54"
+            }
+        ]
+    }
+]
